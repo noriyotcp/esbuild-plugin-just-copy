@@ -1,4 +1,15 @@
 # esbuild-plugin-just-copy
+
+> [!WARNING]
+> This package is deprecated and the repository is archived.
+> esbuild now handles this natively: combine [glob-style entry points](https://esbuild.github.io/api/#glob) with the [`copy` loader](https://esbuild.github.io/content-types/#copy).
+>
+> ```sh
+> esbuild 'assets/**/*' --loader:.png=copy --loader:.txt=copy --outdir=out --outbase=assets
+> ```
+>
+> This copies every matching file into `out/`, keeping the directory structure.
+
 ESBuild plugin for assets copy.
 
 ```sh
